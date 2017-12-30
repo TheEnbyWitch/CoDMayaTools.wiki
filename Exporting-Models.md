@@ -11,3 +11,5 @@ To export models to Call of Duty:
 If your model has cosmetic bones, you can select the bone and press "Set selected as Cosmetic Parent", this is explained in more detail on the Cosmetic Bones page.
 
 If you are exporting a model to be used as an animation model, you only need to select the joints. However for APE/Asset Manager to convert the file to an xmodel for use in-game, it must have meshes.
+
+*It is recommended that you delete non-deformer history before exporting meshes, as these can corrupt the output (specifically weights).*
