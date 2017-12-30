@@ -1,4 +1,3 @@
-## Installation
 1) Download the latest version from the [releases section](https://github.com/Ray1235/CoDMayaTools/releases).
 
 2) Copy unzip the contents to:
