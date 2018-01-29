@@ -1,6 +1,6 @@
 1) Download the latest version from the [releases section](https://github.com/Ray1235/CoDMayaTools/releases).
 
-2) Copy unzip the contents to:
+2) Unzip and copy the contents (CoDMayaTools.py, Updater.exe and the pycod folder) to:
 
 ```
 <USER>\Documents\maya\<Your maya version>\scripts
